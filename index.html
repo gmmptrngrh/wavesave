@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="icon" type="image/png" href="./assets/logo.png">
+    <title>WaveSave</title>
+</head>
+<body>
+    <div class="unfocus-overlay hidden" id="unfocus-overlay"></div>
+    <div class="loading-overlay hidden" id="loading-overlay">
+        <div class="loading-spinner"></div>
+    </div>
+    <div class="top-notification hidden-anim" id="notification">
+        <h4 class="message" id="data-notif-message">Tidak dapat terhubung ke internet</h4>
+    </div>
+    <script src="./script.js" defer></script>
+    <header>
+        <div class="head">
+            <div class="sites-logo">
+                <img src="./assets/logo.png" alt="wavesave logo">
+                <h1>wavesave</h1>
+            </div>
+            <nav>
+                <a class="nav-active" href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="content">
+            <div class="search-box-card">
+                <div class="search-box">
+                    <span class="material-symbols-outlined location-search-logo">
+                        location_on
+                    </span>
+                    <input type="text" name="" id="input-search" placeholder="Kota Bengkulu">
+                    <button class="hidden" id="button-clear-search">
+                        <span class="material-symbols-outlined">
+                            close
+                        </span>
+                    </button>
+                    <!-- <button id="button-search">
+                        <span class="material-symbols-outlined">
+                            search
+                        </span>
+                    </button> -->
+                <template id="suggestion-template">
+                    <div class="suggestion">
+                        <button class="button-suggest">
+                            <p class="suggest-description"></p>
+                        </button>
+                    </div>
+                </template>
+                <div class="search-suggestion hidden" id="suggestion-block">
+                </div>
+                </div>
+            </div>
+            <div class="current-warning-card">
+                <div class="section-lookout hidden" id="section-lookout-warning">
+                    <div class="warning-main">
+                        <span class="material-symbols-outlined">warning</span>
+                        <h1 class="warn-text" id="data-warn-text">Waspada Cuaca Buruk dan Gelombang Tinggi</h1>
+                    </div>
+                </div>
+                <div class="section-head">
+                    <div class="valid-stamp">
+                        <p id="data-valid-date">0000-00-00 00:00 UTC</p>
+                    </div>
+                    <div class="stamp" id="stamp">
+                        <h1 class="show-data-place" id="data-name-place">---</h1>
+                    </div>
+                    <hr>
+                </div>
+                <div class="section-warning">
+                    <div class="info">
+                        <div class="info-tide">
+                            <h1 class="show-data-tide" id="data-avg-tide">-.-- m</h1>
+                            <div class="cat-color" id="tide-cat-color">
+                                <h1 class="show-data-tide-cat" id="data-tide-cat">N/A</h1>
+                            </div>
+                        </div>
+                        <div class="info-tide-static">
+                            <p>Rata - rata Gelombang</p>
+                            <div class="validity">
+                                <p>Berlaku sampai: </p>
+                                    <span class="material-symbols-outlined">timer</span>
+                                <p id="data-validity">0000-00-00 00:00 UTC (N/A)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-detail">
+                    <hr>
+                    <div class="weather-detail">
+                        <div class="weather-side">
+                            <div class="logo">
+                                <span class="material-symbols-outlined" id="weather-type-logo">
+                                    cloud
+                                    <!-- rainy -->
+                                </span>
+                            </div>
+                            <div class="text-detail">
+                                <h4>
+                                    Cuaca
+                                </h4>
+                                <h4 id="data-weather">
+                                    <b>-</b>
+                                </h4>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="wind-speed-side">
+                            <div class="logo">
+                                <span class="material-symbols-outlined">
+                                    air
+                                </span>
+                            </div>
+                            <div class="text-detail">
+                                <h4>
+                                    Kecepatan Angin
+                                </h4>
+                                <h4 id="data-wind-speed">
+                                    <b>-- km/j</b>
+                                </h4>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="wind-direction">
+                            <div class="logo">
+                                <span class="material-symbols-outlined" id="wind-direction-logo">
+                                    assistant_navigation
+                                </span>
+                            </div>
+                            <div class="text-detail">
+                                <h4>
+                                    Angin
+                                </h4>
+                                <h4>Bertiup dari</h4>
+                                <h4 id="data-wind-direction">
+                                    Arah <b>-</b>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-note">
+                    <div class="footnote">
+                        <p class="remark" id="data-station-remark">Digital Forecast by BMKG</p>
+                        <img src="https://www.bmkg.go.id/images/profil/logo-bmkg.png" alt="BMKG Logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
